@@ -1,2 +1,3 @@
 Estudiante de IPSS
 David Valdivia, Ingeniaria en conectividad y redes
+Aprendiendo sobre Git
